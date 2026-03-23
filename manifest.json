@@ -1,0 +1,26 @@
+{
+    "name": "StockPeek",
+    "short_name": "StockPeek",
+    "description": "A simple stock overview Progressive Web App",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#020b18",
+    "theme_color": "#00c06b",
+    "icons": [
+        {
+            "src": "stockpeek-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "stockpeek-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "stockpeek-icon.png",
+            "sizes": "1024x1024",
+            "type": "image/png"
+        }
+    ]
+}
